@@ -9,6 +9,20 @@ This file tracks outreach, archive requests, replies, and next follow-up actions
 
 ## Status Summary
 
+**Update 31 December 2026 — Search 35–49 / agent35–agent49:** the overall case is still open, but the burial identification and prewar household records are major advances. [Detailed evidence and numbered search register](./RESEARCH_LOG.md#research-update-2931-december-2026).
+
+| Current archive thread | Latest activity | Status / next action |
+|---|---|---|
+| Mount Sinai Memorial Parks | 30 Dec: identified Mildred Richards, death 16 Feb 1980, crypt 61165; 31 Dec follow-up sent (Search 48–49 / agent48–agent49) | Confirm birth/maiden name, parents, burial date and plaque inscription; no further reply yet. |
+| Volyn State Archive | 30 Dec acknowledgement of request for voter folios (Search 37 / agent37) | Await original scans and catalog/date clarification. |
+| JHI, Warsaw | New request after earlier negative passport search; 303/V/701 Kowel returnee lists identified (Search 44 / agent44) | Await response and targeted source access. |
+| JRI-Poland #2350 | Follow-up sent 29 Dec | Await substantive reply. |
+| USHMM | Original two-sided CKŻP card supplied 29 Dec (Search 41 / agent41) | Completed this request; investigate further provenance and relationship. |
+| Jewish Care Sydney | Case 12185 inquiry sent 29 Dec (Search 41 / agent41) | Await records; identity and Australian arrival unverified. |
+| HUC Klau Library | 30 Dec newspaper lookup requested; 31 Dec updated with Mildred's name (Search 45, 49 / agent45, agent49) | Await February 1980 issue coverage/notice; no paid work approved. |
+
+Older April entries below are historical; the table above governs current follow-up. No private mail threads or contact details are added here.
+
 - Main case type: `surname-bridge`
 - Official surname: `Krakowski`
 - Possible earlier surname:
@@ -62,10 +76,10 @@ This file tracks outreach, archive requests, replies, and next follow-up actions
 
 ## Recommended Immediate Actions
 
-1. Wait for replies from `JRI-Poland`
-2. Treat `JHI` passport path as checked with negative result
-3. Send `Kovel / community records` request if not yet covered by current outreach
-4. Send `Dukla / Zmigrod` request
+1. Follow up on the Mildred Richards records and Volyn original voter folios.
+2. Treat the JHI passport path as checked with a negative result; pursue distinct source 303/V/701.
+3. Continue the Radom/Amir roster search and Australian immigration lead.
+4. Monitor the outstanding archive replies; do not repeat inquiries without a reason.
 
 ## Reply Log
 

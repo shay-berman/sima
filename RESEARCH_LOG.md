@@ -5,6 +5,8 @@ Time: 09:04 Asia/Jerusalem
 
 ## Table of Contents
 
+- [December 2026 research update (Search 35–49 / agent35–agent49)](#research-update-2931-december-2026)
+
 - [Header Summary](#header-summary)
 - [Executive Summary](#executive-summary)
 - [What The Family Still Needs To Find](#what-the-family-still-needs-to-find)
@@ -50,7 +52,88 @@ Time: 09:04 Asia/Jerusalem
 - [Search Variants For Future Work](#search-variants-for-future-work)
 - [Bottom Line](#bottom-line)
 
+## Research update: 29–31 December 2026
+
+This dated update supersedes the preliminary interpretations and open-status statements in the April 2026 log below. Earlier entries are preserved as research history. Confidence levels distinguish source evidence from a family relationship or an inferred identity.
+
+### Search register (new research passes)
+
+The previous log ends at Search 34. For this reporting convention, each new research pass receives a monotonically increasing identifier `agentX` matching its Search number; the identifier labels the check, not an assertion that a different person or model ran it. Keep the counter increasing in future passes, including negative results. Passes below are reconstructed from the dated research records; some checks ran concurrently.
+
+| Search | Agent | Check / source | Outcome |
+|---|---|---|---|
+| 35 | agent35 | Family archive, 1988 account, past family correspondence and [Kovel pioneers register](https://www.israeli-kovel-org.org/pioneers/pioneers-may-2022.pdf#page=4) | Kovel, names of siblings and Radom/aliyah evidence strengthened; origin/date/parent-name contradictions retained. |
+| 36 | agent36 | [Metryki Wołyń voter index](https://wolyn-metryki.pl/Wolyn/Wyborcy.php?imie_szuk=&nazw_szuk=Boksen&miej_szuk=&para_szuk=) | 12 surname entries; strong match for father's household and three siblings. |
+| 37 | agent37 | [Volyn archive voter inventory](https://volyn.archives.gov.ua/wp-content/uploads/davo-archive/do-1939/F328_1.pdf#page=10), municipal trade register and 1929 business directories | File/year discrepancy identified; no matching trade-register entry. Original voter pages requested. |
+| 38 | agent38 | [Original Stillman letter and envelope](./WILLIAM_STILLMAN_LETTER.md) | Death date, apparent burial date, crypt and aunt designation recovered; earlier translation needs review. |
+| 39 | agent39 | California memorial and death indexes, [broker licensing record](https://pplinfo.dre.ca.gov/License/SearchByLicenseNumber?licenseNumber=00053914), [Stillman burial](https://gravez.me/en/deceased/85251482-662C-4D38-82B5-124A4746B484/YIJcIIauJbpvLOdcHSKf), LA address directories | Likely letter sender identified; date-only death-index results did not establish the aunt. |
+| 40 | agent40 | [Yad Vashem original Pinchas testimony](https://collections.yadvashem.org/en/names/367175), corroborating related entries | Corrected parents and submitter; separate branch likely. |
+| 41 | agent41 | [USHMM CKŻP survivor record](https://www.ushmm.org/online/hsv/person_view.php?PersonId=13759392), [migration index](https://www.ushmm.org/remember/resources-holocaust-survivors-victims/database-of-holocaust-survivor-and-victim-names/search-names/person?pid=4864187) | Michał's originals obtained; case 12185 found, no proved kinship or Australian arrival. |
+| 42 | agent42 | JDC Names Index: [Chaim remittance](https://names.archives.jdc.org/#/document/remittances/1250704), [Sara DP card](https://names.archives.jdc.org/#/document/index_cards/77019) | Unconfirmed/unrelated candidates; no demonstrated match to Sima's siblings. |
+| 43 | agent43 | [Israel State Archives arrival manifests](https://www.archives.gov.il/details/000ilq8), [naturalization record](https://www.archives.gov.il/details/000jkql) | No confident Sima match in inspected January pages; Chaim b.1919 Aleksandrovsk is a different likely family. |
+| 44 | agent44 | [JHI CKŻP finding aid](https://www.jhi.pl/storage/file/core_files/2021/9/9/58d367574e836d7a27361617f8325482/WEiS_303%3AV.pdf#page=88) | Unit 303/V/701 named Kowel-returnee lists identified; not examined at person level. |
+| 45 | agent45 | [HUC periodicals catalog](https://huc.edu/libraries/special-collections/lucille-klau-carothers-american-jewish-periodical-center/?pg=17), [LA bound-periodical holdings context](https://huc.edu/wp-content/uploads/Sifron-Fall-24.pdf#page=6) | February 1980 newspaper lookup requested; availability and notices not yet confirmed. |
+| 46 | agent46 | [ISA Italia manifest](https://www.archives.gov.il/details/000ilq8), [original Beker immigration certificate](https://www.israeli-kovel-org.org/teutot/teud100a.pdf#page=2) | Positive archival control: Israel and Fejga Beker, certificate 70194, 23 Jan 1935; no evidence Sima traveled with them. |
+| 47 | agent47 | [Radom Yizkor](https://www.jewishgen.org/yizkor/radom/rad173.html), [Hadera conservation study](https://apps.land.gov.il/IturTabotData/nispachim/haifa/3050380/12.pdf#page=33), Amir local archive references | Focused Radom-to-Amir roster path; no Sima-specific roster located, catalog access restricted. |
+| 48 | agent48 | Mount Sinai reply (30 Dec), [Gravez record](https://gravez.me/en/deceased/6AEF67E0-B64F-49A1-833A-3B34D9AF8660) and [California Death Index](https://www.ancestry.com/search/collections/5180/records/13824743) | Mildred Richards named; exact death date and crypt verified, full index details blocked. |
+| 49 | agent49 | Archive correspondence recheck and follow-up to Mount Sinai and HUC (31 Dec) | Two follow-ups sent with family approval; no further evidence or payment yet. |
+
+### Los Angeles aunt (Search 38–39, 45, 48–49; agent38–agent39, agent45, agent48–agent49): Mildred Richards — burial identification confirmed
+
+- **New evidence (30 December 2026):** Mount Sinai Memorial Parks' Director of Client Services confirmed in correspondence that **Mildred Richards** matches the death date and wall crypt number supplied from the family's 1980 letter.
+- The [cemetery's Gravez memorial](https://gravez.me/en/deceased/6AEF67E0-B64F-49A1-833A-3B34D9AF8660) independently displays the name, death date **16 February 1980**, Mount Sinai Hollywood Hills, Garden of Shemot, section `LA-SH-W6`, row 1, space `61165_0`. The site includes a photograph of the plaque. The Hebrew inscription and birth year are not reliably legible in the available image.
+- The original [William Stillman letter](./WILLIAM_STILLMAN_LETTER.md) refers to Sima's aunt, gives the death date and crypt, and appears to state burial on 21 February 1980. The cemetery response confirms death date and space; the burial date remains to be confirmed. The exact biological relationship, maiden surname, parents, birthplace and wartime history remain unknown. The name Ada in an old family note is not confirmed.
+- The California Death Index exact-name search for 1980 located one matching entry in Los Angeles, [Ancestry record 13824743](https://www.ancestry.com/search/collections/5180/records/13824743). The full details were not accessible; no birth or parent data are inferred from this index.
+- A [California broker license](https://pplinfo.dre.ca.gov/License/SearchByLicenseNumber?licenseNumber=00053914) and [William Stillman's burial record](https://gravez.me/en/deceased/85251482-662C-4D38-82B5-124A4746B484/YIJcIIauJbpvLOdcHSKf) support a likely identification of the letter's sender. His precise relationship to Mildred and Sima is not established.
+- **Next:** obtain birth and maiden-name evidence (death certificate, interment/mortuary records, census, naturalization, marriage and probate), a better plaque image, and contemporary funeral notices. Follow-up requests were sent to Mount Sinai and the HUC Klau Library on 31 December; no further answers or paid orders yet. The [LA County informational death-record request](https://www.lavote.gov/home/records/death-records/death-records-request/online-request) is a possible official route.
+
+### Prewar Kovel household (Search 36–37; agent36–agent37): strong external corroboration of Sima's father and three siblings
+
+The [Metryki Wołyń voter index, surname Boksen](https://wolyn-metryki.pl/Wolyn/Wyborcy.php?imie_szuk=&nazw_szuk=Boksen&miej_szuk=&para_szuk=) gives the following entries, unusually close to the names and ages in Sima's family records:
+
+| Indexed list year | Name as indexed | Birth | Address / note |
+|---|---|---|---|
+| 1928 | Jeruchim Mejer Boksenbaum | 1881 | Łucka 93, Kovel |
+| 1935 | Jeruchim Mejer Boksenbaum | 19 Feb 1881 | Łucka 81; merchant |
+| 1935 | Sura Tauba Boksenbaum | 1889 | Łucka 81; household |
+| 1935 | Frejda Szejndla Boksenbaum | 1909 | Łucka 81; with parents |
+| 1938 | Jeruchim Mejer Boksenbaum | 1881 | Al. M. Piłsudskiego 81; merchant |
+| 1938 | Sura Tauba Boksenbaum | 1889 | Al. M. Piłsudskiego 81; household |
+| 1938 | Sonia Bejla Boksenbaum | 1911 | Al. M. Piłsudskiego 81; with parents |
+| 1938 | Chaim Lejzor Boksenbaum | 1913 | Al. M. Piłsudskiego 81; with parents |
+
+**Assessment:** Strong convergence with Sima's first-person account naming her leather-merchant father Yerucham Meir, older sisters Frejda and Sonia, and younger brother Chaim. This is an independent prewar record set, not proof of their fates during the Holocaust. The shared street number and recurring households support a street-renaming/address-continuity hypothesis; this needs the original pages. Sura Tauba may have been the second wife but her relationship is not verified. Sara is not yet identified in these entries.
+
+The 1935 index citation for archival file 243 conflicts with the [Volyn State Archive inventory F.328, op.1](https://volyn.archives.gov.ua/wp-content/uploads/davo-archive/do-1939/F328_1.pdf#page=10), which describes file 243 as a 1938 Kowel city precinct list. Requests for scans of the relevant folios and adjacent/title pages were submitted and acknowledged on 30 December 2026; no original scans received yet. Do not silently resolve the dates or conclude that the family was present after the latest record.
+
+### Michał Boksenbojm (Search 41, 44; agent41, agent44): a survivor record and an Australian migration lead, kinship unproved
+
+- [USHMM person 13759392](https://www.ushmm.org/online/hsv/person_view.php?PersonId=13759392), CKŻP registration card 19364 (RG-15.057M, accession 1995.A.0980). Both sides of the original card were obtained from USHMM on 29 December. It records birth 13 May 1920, father Piotr, mother Ruchla Lerner; residence in Kowel, Novosibirsk region, service in the Red Army, and postwar Łódź. The handwritten wording does not establish his birthplace with certainty.
+- A second [USHMM migration index entry](https://www.ushmm.org/remember/resources-holocaust-survivors-victims/database-of-holocaust-survivor-and-victim-names/search-names/person?pid=4864187) lists Michał Boksenbojm, Australian Jewish Welfare and Relief Society case 12185 (RG-69.004M). The record is a lead, not proof of arrival in Australia or that this is the same man. Jewish Care Sydney was contacted for access.
+- The [JHI finding aid, CKŻP Records and Statistics Department 303/V](https://www.jhi.pl/storage/file/core_files/2021/9/9/58d367574e836d7a27361617f8325482/WEiS_303%3AV.pdf#page=88) lists unit 701 (1946 lists of former Kowel residents in Poland). This is a specific, unexamined source worth requesting, rather than repeating the unsuccessful Sima passport search.
+- Do not equate Piotr with Pinchas or infer a relation to Sima without further evidence.
+
+### Correction to Search 31 (Search 40; agent40): Yad Vashem Boksenbojm branch
+
+The original Pages of Testimony were rechecked. [Pinchas, 367175](https://collections.yadvashem.org/en/names/367175), born 1890 in Chełm, records parents **Moshe and Rakhel**, spouse Rachel, and niece **Bluma Hertzog** as submitter. [Rachel, 340536](https://collections.yadvashem.org/en/names/340536) and the records for [Ester, 3904709](https://collections.yadvashem.org/en/names/3904709) and [Jakow, 324029](https://collections.yadvashem.org/en/names/324029) support a separate Chełm-linked household/branch. The earlier attribution to Zachar and Ida Wos is not supported by the original Pinchas record. Treat both the Alter entries and the Holon submitter as unresolved leads, not proven relatives. No link to Sima's direct household has been established.
+
+### Sima's biography and aliyah (Search 35, 43, 46–47; agent35, agent43, agent46–agent47): Kovel and Radom strengthened, date unresolved
+
+In the family's first-person 1988 account, Sima says she was born in Kovel on 24 December 1912, her father was Yerucham Meir Boksenboim, and describes Frejda, Sonia, Sara and Chaim. The account names Radom hachshara (Hashomer Hatzair preparation for aliyah), then aliyah on 24 January 1935 and Hadera/Amir. It conflicts with the later Dukla origin field and 28 January date; the marriage record still gives Krakowski and different parent-name details. The 24/28 January gap may reflect different administrative milestones, but that has not been demonstrated.
+
+- [Kovel pioneers register, May 2022, p. 4](https://www.israeli-kovel-org.org/pioneers/pioneers-may-2022.pdf#page=4) lists Sima Boksenboim/Berman, Amir, year 1934; another discrepancy to resolve rather than harmonize.
+- [Radom Yizkor book, pp. 189–191](https://www.jewishgen.org/yizkor/radom/rad173.html) describes a Radom hachshara associated with the Galil/Three V's group, part of which later joined Amir at Hadera. This corroborates a research route, not a person-level roster or identification of Sima.
+- Relevant arrival manifests in the [Israel State Archives](https://www.archives.gov.il/details/000ilq8) were reviewed around the relevant dates and no confident Sima match was found. A documented Kovel immigrant pair on 23 January 1935 provides a positive control for the archive and highlights the importance of adjacent dates and dependent entries; it does not establish Sima's voyage.
+- **Next:** request Radom hachshara rosters and Hadera/Amir intake records (23–28 January 1935), and continue targeted official migration searches.
+
+### What remains unresolved
+
+The evidence has substantially narrowed the case but does not yet establish the fate of Sima's father or siblings, the identity of her birth mother, the Krakowski/Boksenbaum surname bridge, the precise kinship of Mildred Richards, or a definitive official aliyah manifest for Sima. Records of historical correspondence are retained privately; this public summary deliberately omits private email threads and personal contact details.
+
+
 ## Header Summary
+
+**Historical baseline (April 2026): see the dated December update above for current findings and corrections.**
 
 Search focus:
 - Local files for `Sima Berman`, `Krakowski`, `Buxenboim/Buxenbaum`, `Dukla`, parents, and siblings
@@ -1300,6 +1383,8 @@ Conclusion:
   3. family-held material naming one sibling
 
 ### Search 31 - Internal Yad Vashem family-cluster hit: `Boksenbojm` in `Kowel`
+
+**Correction (Search 40 / agent40, 29 December 2026):** the original Pinchas Page of Testimony was rechecked; the earlier parent and submitter reading below is superseded. See the [December update](#research-update-2931-december-2026).
 
 Goal:
 - review an internal Yad Vashem result that surfaced outside the public web-indexed path

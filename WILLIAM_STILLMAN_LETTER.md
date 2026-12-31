@@ -2,6 +2,12 @@
 
 This page records the family letter that appears to have informed Sima about the death of the surviving aunt in Los Angeles.
 
+## December 2026 update (Search 38, 39, 48–49 / agent38, agent39, agent48–agent49)
+
+The cemetery confirmed on 30 December 2026 that the deceased corresponding to the letter's death date of **16 February 1980** and Wall Crypt **61165** is **Mildred Richards**. Its [Gravez memorial](https://gravez.me/en/deceased/6AEF67E0-B64F-49A1-833A-3B34D9AF8660) displays the same name, death date and crypt (61165_0), Garden of Shemot. The original Yiddish letter refers to Sima's aunt; the reading of the burial date as 21 February 1980 awaits separate confirmation. William appears to have known the aunt for 52 years (~1928); his exact relationship is unresolved. A likely matching [broker license](https://pplinfo.dre.ca.gov/License/SearchByLicenseNumber?licenseNumber=00053914) and [burial record](https://gravez.me/en/deceased/85251482-662C-4D38-82B5-124A4746B484/YIJcIIauJbpvLOdcHSKf) were located. A request for Mildred's maiden name, parents, birth record and a clearer plaque photograph was sent on 31 December.
+
+**Translation caution:** the earlier paraphrases below are preliminary and contain unverified wording. They must not be treated as a literal or complete Yiddish transcription. A professional re-reading is still needed. The precise biological relationship and wartime history of Mildred remain unproved. See the [numbered research update](./RESEARCH_LOG.md#research-update-2931-december-2026).
+
 ## Why this letter matters
 
 - It identifies a sender: `William Stillman`
@@ -22,8 +28,7 @@ This letter is one of the strongest surviving U.S. branch clues in the case.
 - **Sender:** `William Stillman`
 - **Address:** `432 South Curson Avenue, Los Angeles, California 90036, U.S.A.`
 - **Postmark:** `22 FEB 1980`
-- **Recipient:** `Dear Sima Berman`
-- **Additional addressee text:** `Estate of ...` (not fully legible)
+- **Recipient:** `Mrs Sima Berman`, Amir, Upper Galilee (based on December re-reading; the earlier 'Estate of' reading is not supported)
 - **Country:** `Israel`
 
 ## Page 1
