@@ -3,6 +3,17 @@
 Date created: 2026-04-16
 Timezone: Asia/Jerusalem
 
+## Kovel and California · 1 January 2027
+
+| Branch | Evidence | Next test | Status |
+|---|---|---|---|
+| Perl | Family account and Kovel household, agent36–agent37 | Find parents’ marriage or a child’s birth naming the mother and her parents. | Open |
+| Łapides | Shared address, agent76 | Check folio 42v, entries 821–826; look for Lejb and Leja’s marriage around 1935–39. | Awaiting scan; marriage open |
+| Mildred | Maternal surname, agent75; census candidate, agent77–agent79 | Match naturalization and birth details before comparing parents with Perl. | Open |
+| Siblings | Namesakes excluded, agent65 and agent80 | Continue with place, parent names, married names and wartime records. | Open |
+
+Do not merge branches on surname or residence alone. Check paternal or marriage ties if the maternal hypothesis fails. Keep Shmulik’s Lithuanian family separate.
+
 ## Purpose
 
 This file tracks outreach, archive requests, replies, and next follow-up actions for the Sima Berman / Buxenbaum research case.

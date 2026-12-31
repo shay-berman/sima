@@ -2,6 +2,12 @@
 
 This repository is the main tracking hub for the genealogy research into the birth family of `Sima Berman`.
 
+## Latest checked findings · 1 January 2027
+
+[Evidence and sources: Search 65 and 75–80](./RESEARCH_LOG.md#research-update-1-january-2027) · [Open tests](./RESEARCH_TRACKER.md#kovel-and-california--1-january-2027)
+
+The 1938 Kowel voter index places the Boksenbaum and Łapides names at the same address. The California index gives Lapidos as a maternal surname. These are leads, not proof of kinship.
+
 ## Main Goal
 
 Identify the birth family of:

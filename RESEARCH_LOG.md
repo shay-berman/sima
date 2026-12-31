@@ -5,6 +5,8 @@ Time: 09:04 Asia/Jerusalem
 
 ## Table of Contents
 
+- [January 2027: Kovel and California evidence](#research-update-1-january-2027)
+
 - [December 2026 research update (Search 35–49 / agent35–agent49)](#research-update-2931-december-2026)
 
 - [Header Summary](#header-summary)
@@ -51,6 +53,33 @@ Time: 09:04 Asia/Jerusalem
 - [Yad Vashem Check](#yad-vashem-check)
 - [Search Variants For Future Work](#search-variants-for-future-work)
 - [Bottom Line](#bottom-line)
+
+## Research update: 1 January 2027
+
+Selected checks, not a renumbering of the full working log. Each agentN identifies the corresponding numbered check, not a person. No relationship between the two families has been established.
+
+### Search 76 / agent76 — Two surnames at the same address
+
+The 1938 Kowel voter index lists **Jeruchim Mejer and Chaim Lejzor Boksenbaum** (823–824) followed by **Lejb and Leja Łapides** (825–826) at Al. M. Piłsudskiego 81. See [Boksenbaum index](https://wolyn-metryki.pl/Wolyn/Wyborcy.php?imie_szuk=&nazw_szuk=Boksen&miej_szuk=&para_szuk=) and [Łapides index](https://wolyn-metryki.pl/Wolyn/Wyborcy.php?imie_szuk=&nazw_szuk=apid&miej_szuk=&para_szuk=), F328/1/30, folio 42 verso, scan 44. **Index evidence only:** the address does not establish a shared apartment, household or kinship. Check all entries 821–826 against the original.
+
+The 1928 voter entries place Chaim Lejzor Łapides at Łucka 91 and Jeruchim Mejer Boksenbaum at 93. The [1929 trade directory, p. 2174, Olejarnie](https://kehilalinks.jewishgen.org/kovel/kovelbiz3.pdf#page=1) lists A. Lapidus at 91 and Ch. Lapidus at 233. These are business addresses. Do not equate the namesakes. The 1937 residence date is not a marriage date.
+
+### Search 75 / agent75 — A maternal surname in California
+
+The [California death index entry](https://www.familysearch.org/ark:/61903/1:1:VGB6-Z5W) for Mildred Richards, died 16 February 1980 in Los Angeles County, reports birth on 25 July 1896 outside the US. **Lapidos is the maternal surname field**, not proof of Mildred’s or Perl’s birth surname. Two transcriptions of this index are one source, not two. The burial match in Search 48 remains distinct from proof of kinship.
+
+### Search 77 / agent77 and Search 79 / agent79 — Read the census columns
+
+[1950 US census scan](https://www.familysearch.org/ark:/61903/3:1:3QHK-9QH7-1SQQ-4?view=index), Los Angeles, ED 66-1599, sheet 74, line 20, household 135: a Mildred Richards, 53, born in Poland, naturalized, marked **Nev** (never married). Head of household does not mean widowed or divorced. [NARA column key](https://www.archives.gov/files/calendar/genealogy-series/2022-03-02-kluskens-presentation.pdf#page=26). The street appears to read Malabar; independent directory confirmation is pending. [Sheets 71 onward](https://www.archives.gov/research/census/1950/faqs) need not follow street order. The age fits, but identifying this woman with the 1980 decedent requires another record.
+
+### Search 78 / agent78 — Identity test still open
+
+No reliable match yet for arrival, marriage or naturalization. Direct index access was limited. Check both [Los Angeles M1525 series](https://www.archives.gov/riverside/finding-aids/naturalization-records.html), then the petition and any name changes. Compare the original [SS-5 application](https://www.ssa.gov/foia/request.html), if obtainable, with birth records for Sima and her siblings. No paid copy was ordered.
+
+### Search 65 / agent65 and Search 80 / agent80 — Exclusions
+
+- [Yad Vashem 998949](https://collections.yadvashem.org/en/names/998949): Khaim Leizer, born in Ożarów in 1927 to Moshe and Sima, does not match the 1913 Kovel candidate.
+- [Arolsen 81747907](https://collections.arolsen-archives.org/en/document/81747907), IRO 51/982, 12 July 1951, line 3: Sara Boksenbaum, born Gotlibowicz, 15 May 1915 in Skulsk, does not match Sima’s sister. A destination on a list is not proof of arrival. Neither exclusion establishes what happened to the siblings.
 
 ## Research update: 29–31 December 2026
 
