@@ -12,6 +12,8 @@ Timezone: Asia/Jerusalem
 | Mildred | Maternal surname, agent75; census candidate, agent77–agent79 | Match naturalization and birth details before comparing parents with Perl. | Open |
 | Siblings | Namesakes excluded, agent65 and agent80 | Continue with place, parent names, married names and wartime records. | Open |
 
+**Follow-up (agent82–agent86):** Test the pre-1919 address independently of the 1938 roll. Check Volyn fond 46 for a specific marriage file. The Portland line is a separate lead only.
+
 Do not merge branches on surname or residence alone. Check paternal or marriage ties if the maternal hypothesis fails. Keep Shmulik’s Lithuanian family separate.
 
 ## Purpose

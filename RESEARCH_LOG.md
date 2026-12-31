@@ -81,6 +81,22 @@ No reliable match yet for arrival, marriage or naturalization. Direct index acce
 - [Yad Vashem 998949](https://collections.yadvashem.org/en/names/998949): Khaim Leizer, born in Ożarów in 1927 to Moshe and Sima, does not match the 1913 Kovel candidate.
 - [Arolsen 81747907](https://collections.arolsen-archives.org/en/document/81747907), IRO 51/982, 12 July 1951, line 3: Sara Boksenbaum, born Gotlibowicz, 15 May 1915 in Skulsk, does not match Sima’s sister. A destination on a list is not proof of arrival. Neither exclusion establishes what happened to the siblings.
 
+### Search 82 / agent82 — Does the childhood memory identify these neighbors?
+
+Sima’s account dated 16 February 1988 says her mother’s relatives lived in the same house as her parents. She names neither the address nor those relatives in this passage. Her mother died when Sima was about five and a half (around 1918); Sima left for Palestine in 1935. The couple at no. 81 in the 1938 index is listed there from 1937. **This is not a direct identification of Sima’s childhood household.** Seek a pre-1919 residential record and an independent parentage record.
+
+### Search 83 / agent83 — Street names are not parcel identifiers
+
+A [1928 trade advertisement, p. 88](https://bcpw.bg.pw.edu.pl/Content/8193/PDF/ppb28_nr8.pdf#page=88) lists the Armarnik mill at Łucka 49. [Local history citing the 1939 directory](https://kovel.media/stolitnij-kovel-parovyj-mlyn-armarnika/) gives Piłsudskiego 29. [Street history](https://kovel.media/tag/vulyczya-nezalezhnosti/) describes the former Łucka corridor. Renumbering is plausible, not a formula for converting the Boksenbaum addresses 93 and 81. Check parcel maps or owner lists, not street numbers alone.
+
+### Search 84 / agent84 and Search 85 / agent85 — A separate Portland lead
+
+A [family compilation](https://www.btstack.com/Names%20of%20Etta%20Lapides%20Robinson.html) led to a [1905 Portland marriage register image, p. 11](https://www.btstack.com/Family/Jacob%20Robinson%20docs.pdf#page=11) naming Jacob Robinson’s mother as Ida Lappides, and a [gravestone image, p. 11](https://www.btstack.com/Family/Yetta-Etta-Hattie-Edith%20Robinson%20docs.pdf#page=11) giving the patronymic Chaim Eliezer. These do **not** establish a link to Sima, Perl or Mildred. Keep this cluster outside the family tree.
+
+### Search 86 / agent86 — Where to look for a marriage
+
+The [AGAD inventory](https://agad.gov.pl/inwentarze/indemetr.html) and [JewishGen guide](https://www.jewishgen.org/ukraine/OTW_Kovel_Records.asp) did not identify a relevant Kowel Jewish marriage book for 1935–39. This is a catalog gap, not proof of loss. The [Volyn archive guide, printed pp. 65–68](https://volyn.archives.gov.ua/Publicat/arkhiv_Volyn.pdf) describes legalization of Jewish marriages and corrections to civil records in fond 46. No individual case file for Lejb or Leja has yet been identified.
+
 ## Research update: 29–31 December 2026
 
 This dated update supersedes the preliminary interpretations and open-status statements in the April 2026 log below. Earlier entries are preserved as research history. Confidence levels distinguish source evidence from a family relationship or an inferred identity.
