@@ -2,6 +2,8 @@
 
 This repository is the main tracking hub for the genealogy research into the birth family of `Sima Berman`.
 
+[עץ המשפחה ומפת הקשרים](./FAMILY_TREE.md) · [Family tree · Hebrew](./family-tree.html)
+
 ## Latest checked findings · 1 January 2027
 
 [Evidence and sources: Search 65 and 75–80](./RESEARCH_LOG.md#research-update-1-january-2027) · [Open tests](./RESEARCH_TRACKER.md#kovel-and-california--1-january-2027)

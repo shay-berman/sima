@@ -1,0 +1,38 @@
+flowchart TB
+  subgraph Core["משפחת סימה · לפי עדותה והמסורת המשפחתית"]
+    direction TB
+    father("ירוחם מאיר בוקסנבאום<br/>אב לפי עדות סימה"):::known
+    mother("פרל · אם לפי המשפחה<br/>שם נעורים לא ידוע"):::family
+    sibs{{"ילדי המשפחה לפי העדות"}}:::hub
+    father --- sibs
+    mother --- sibs
+    sibs --- freida("פרידה"):::family
+    sibs --- sonia("סוניה"):::family
+    sibs --- sima(["סימה ברמן · 1912"]):::focus
+    sibs --- sara("שרה"):::family
+    sibs --- chaim("חיים"):::family
+    sima ---|נישואין| shmuel("שמואל ברמן · שמוליק"):::known
+  end
+  subgraph Kovel["קובל · התאמות ברשימות, לא עץ יוחסין מוכח"]
+    direction TB
+    home["פילסודסקי 81 · 1938"]:::hub
+    sura("סורה טאובה בוקסנבאום<br/>מה הקשר למשפחה?"):::open
+    couple("לייב ולאה לפידס<br/>שכנים או קרובים?"):::open
+    home -.- sura
+    home -.- couple
+  end
+  subgraph USA["ארצות הברית · זהויות בבדיקה"]
+    direction TB
+    mild("מילדרד ריצ׳רדס<br/>הדודה מן המכתב?"):::open
+    mom("לפידוס · שם אם באינדקס<br/>זהות האם לא ידועה"):::open
+    census("מילדרד במפקד 1950<br/>האם זו אותה אישה?"):::open
+    mild -.- mom
+    mild -.- census
+  end
+  father -. התאמת שם וכתובת .- home
+  sima -. מכתב משנת 1980 .- mild
+  classDef focus fill:#124D44,color:#FFFFFF,stroke:#08382F,stroke-width:3px
+  classDef known fill:#DDF4EA,color:#103E34,stroke:#227761,stroke-width:2px
+  classDef family fill:#E6EFFD,color:#183C65,stroke:#49729C
+  classDef open fill:#FFE4E6,color:#86162A,stroke:#BC233F,stroke-width:2px,stroke-dasharray:5 3
+  classDef hub fill:#F5F2EB,color:#423C31,stroke:#948A79
