@@ -97,6 +97,16 @@ A [family compilation](https://www.btstack.com/Names%20of%20Etta%20Lapides%20Rob
 
 The [AGAD inventory](https://agad.gov.pl/inwentarze/indemetr.html) and [JewishGen guide](https://www.jewishgen.org/ukraine/OTW_Kovel_Records.asp) did not identify a relevant Kowel Jewish marriage book for 1935–39. This is a catalog gap, not proof of loss. The [Volyn archive guide, printed pp. 65–68](https://volyn.archives.gov.ua/Publicat/arkhiv_Volyn.pdf) describes legalization of Jewish marriages and corrections to civil records in fond 46. No individual case file for Lejb or Leja has yet been identified.
 
+### Search 87 / agent87 and Search 88 / agent88 — A couple at Łucka 91
+
+The [Page of Testimony for Yehuda Leib Lapidot](https://collections.yadvashem.org/en/names/856619) supplies a particularly useful address: **Łucka 91**, the address of Chaim Lejzor Łapides in the 1928 voter index. The page names the father as Chaim, gives 1908 as the birth year and describes Yehuda Leib as an industrialist. It does not identify his industry. The candidate Lejb in the 1938 roll was born in 1906, not 1908.
+
+### Search 89 / agent89 — What the other pages establish
+
+The [page for Lea née Konda](https://collections.yadvashem.org/en/names/823215) gives the same wartime address, her husband Yehuda Leib and a five-year-old child, Natan Lazar. Both spouses’ pages were submitted by the same relative, Menakhem Konda, not independent witnesses. The 1913 birth year for Lea matches the voter index. A [separate page for Chaim Lapidot](https://collections.yadvashem.org/en/names/778239) mentions an oil mill, but gives 1884 rather than 1881 and supplies no street address. It does not establish that he was Yehuda Leib’s father.
+
+**Keep three questions separate:** Was this the couple at Piłsudskiego 81 in 1938? Was the Chaim at Łucka 91 the father on the testimony? Was either household related to Perl or Mildred? None is proved by these records. The two street numbers are not interchangeable.
+
 ## Research update: 29–31 December 2026
 
 This dated update supersedes the preliminary interpretations and open-status statements in the April 2026 log below. Earlier entries are preserved as research history. Confidence levels distinguish source evidence from a family relationship or an inferred identity.
