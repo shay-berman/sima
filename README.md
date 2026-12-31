@@ -19,7 +19,19 @@ Current research focus:
 - identify siblings and surviving branches
 - locate official pre-immigration records from `1935`
 
-## Current Status
+## Current Status (updated 31 December 2026)
+
+### Latest breakthroughs and corrections
+
+- **Search 48 / agent48 — Los Angeles aunt:** Mount Sinai confirmed that `Mildred Richards` matches the death date `16 Feb 1980` and wall crypt `61165`. [Cemetery memorial and plaque](https://gravez.me/en/deceased/6AEF67E0-B64F-49A1-833A-3B34D9AF8660). Her maiden name, parents, precise relationship to Sima and wartime history remain to be established.
+- **Search 36–37 / agent36–agent37 — prewar Kovel household:** the [voter index](https://wolyn-metryki.pl/Wolyn/Wyborcy.php?imie_szuk=&nazw_szuk=Boksen&miej_szuk=&para_szuk=) closely matches `Jeruchim Mejer Boksenbaum` (b. 1881, merchant), `Frejda Szejndla` (1909), `Sonia Bejla` (1911), `Chaim Lejzor` (1913) and `Sura Tauba` (1889) at Łucka / Piłsudskiego 81. Original archival pages are pending; the identity of Sura Tauba and the fate of the family remain unproved.
+- **Search 41 / agent41 — survivor:** original [USHMM registration card](https://www.ushmm.org/online/hsv/person_view.php?PersonId=13759392) of Michał Boksenbojm obtained; separate Australian welfare case 12185 is a lead, not proven kinship or migration.
+- **Search 40 / agent40 — correction:** original [Pinchas Page of Testimony](https://collections.yadvashem.org/en/names/367175) names Moshe and Rakhel as parents and niece Bluma Hertzog as submitter, not Zachar or Ida Wos. The Chełm-linked branch is unconnected to Sima so far.
+- **Search 35, 46–47 / agent35, agent46–agent47 — aliyah:** Sima's own 1988 account emphasizes Kovel, Radom hachshara and 24 January 1935. The strongest new archive target is Radom-to-Amir group records; 24 vs 28 January 1935, Dukla vs Kovel and Krakowski vs Boksenbaum remain unresolved.
+
+See the [December research update (Search 35–49, agent35–agent49)](./RESEARCH_LOG.md#research-update-2931-december-2026) for sources, negative checks and the full evidence register.
+
+### Earlier documentary anchors
 
 The strongest current findings are:
 
@@ -37,9 +49,7 @@ The strongest current findings are:
     - `Sonia`
     - `Sara`
     - `Chaim`
-- `JHI` has already replied once:
-  - no passport found in the first pass
-  - a second check is now in progress using `Kovel / Kowel` as the place-of-birth anchor
+- `JHI` found no passport after two checks; a distinct 1946 Kowel returnee-list source is now a priority
 - internal Yad Vashem searching has identified a real `Boksenbojm` family branch in `Kowel`, but it is not yet proven to be Sima's immediate household
 
 ## Start Here
@@ -132,12 +142,7 @@ Did the same woman and family move between these surname lines before immigratio
 
 ### 2. Missing immediate family records
 
-Still not proven directly in records:
-- `Frida`
-- `Sonia`
-- `Sara`
-- `Chaim`
-- direct household of `Yerucham Meir Buxenbaum`
+Independent voter-index entries now strongly corroborate the father and three siblings; original folios remain pending. Sara is not identified in those entries and the fate of all four siblings remains unproved.
 
 ### 3. Kovel Boksenbojm cluster
 
@@ -207,12 +212,10 @@ Important current thread:
 
 The highest-value next steps are:
 
-1. wait for the second `JHI` reply
-2. process any reply from `Mount Sinai`
-3. continue mining the internal Yad Vashem `Boksenbojm` cluster
-4. identify submitters and surviving branches tied to:
-   - `Ida Wos`
-   - the `Holon` submitter / son-in-law
+1. Obtain Mildred Richards' birth/maiden name, parents and death record; check February 1980 funeral notices.
+2. Obtain original Volyn voter folios and compare the family against wartime records.
+3. Investigate Michał Boksenbojm through the distinct JHI Kowel list and Australian case 12185; test kinship rather than assume it.
+4. Locate Radom hachshara and Amir intake rosters; reconcile the aliyah date and surname evidence.
 
 ## Repo Use
 

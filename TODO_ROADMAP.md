@@ -1,6 +1,6 @@
 # Sima Research TODO and Roadmap
 
-Date: 2026-04-17
+Date: 2026-12-31 (April roadmap retained as historical context)
 Timezone: Asia/Jerusalem
 
 ## Purpose
@@ -75,6 +75,10 @@ It is intended to serve as a high-level roadmap alongside the detailed research 
 - internal Yad Vashem UI revealed a real `Boksenbojm` cluster in `Kowel`
 - this confirmed a real surname branch in the city, even though it is not yet proven as Sima's direct household
 
+## December 2026 progress (Search 35–49 / agent35–agent49)
+
+The burial/memorial identification criterion has been met: Mildred Richards, exact death date and crypt. The Kovel household is strongly supported by external voter-index records; original folios remain pending. Three siblings and father can now be searched by fuller names and birth years. The earlier Pinchas/Ida Wos reading has been corrected, and an independent Michał survivor/migration lead plus a Radom-to-Amir research route are now open. See the [numbered update](./RESEARCH_LOG.md#research-update-2931-december-2026).
+
 ## Current Open Problems
 
 ### 1. Surname contradiction
@@ -90,30 +94,20 @@ We still do not have the archive record that proves how these lines connect.
 
 ### 2. Missing immediate family records
 
-Still not proven directly:
-- father line under the original surname
-- mother's exact identity
-- siblings:
-  - `Frida`
-  - `Sonia`
-  - `Sara`
-  - `Chaim`
+Strong voter-index matches exist for father, Frida, Sonia and Chaim; original archival pages, Sara's record, mother's identity and the family's wartime fates remain unresolved.
 
 ### 3. Los Angeles surviving aunt
 
-Still unresolved:
-- exact identity of the surviving aunt
-- whether she is indeed memorialized at `Mount Sinai`
-- what surname she used in the United States
-- how `William Stillman` connects to her
+Burial identification confirmed as `Mildred Richards`, 16 February 1980, Mount Sinai Hollywood Hills, crypt 61165. Unresolved: birth/maiden name, parents, exact kinship to Sima, immigration and wartime history, and Stillman's relationship.
 
 ## Immediate TODO
 
 ### Waiting for replies
 
-- [ ] wait for second `JHI` reply after the `Kovel / Kowel` clarification
-- [ ] wait for `Mount Sinai Memorial Parks` reply
-- [ ] wait for `JRI-Poland` reply
+- [x] Mount Sinai burial identification; [ ] await reply to the maiden-name / parent-record follow-up
+- [ ] await Volyn voter folio scans
+- [ ] await JHI distinct postwar-record and JRI-Poland follow-ups
+- [ ] await Jewish Care Sydney case 12185 and HUC February 1980 newspaper lookup
 - [ ] monitor replies from previous `Kovel` outreach emails
 - [ ] monitor replies from the `JRI-Poland` forum thread
 
