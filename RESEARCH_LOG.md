@@ -107,6 +107,12 @@ The [page for Lea née Konda](https://collections.yadvashem.org/en/names/823215)
 
 **Keep three questions separate:** Was this the couple at Piłsudskiego 81 in 1938? Was the Chaim at Łucka 91 the father on the testimony? Was either household related to Perl or Mildred? None is proved by these records. The two street numbers are not interchangeable.
 
+### Search 92 / agent92 — A property identifier for Łucka 93
+
+The 1928 voter index gives Jeruchim Mejer Boksenbaum’s address as Łucka 93 in Kowel. Four *Monitor Polski* auction notices group **93 and 95** under mortgage **8512** and loan **50854**. The [1931](https://monitorpolski.gov.pl/M1931085000000.pdf#page=7) and [1932](https://dziennikustaw.gov.pl/M1932232000000.pdf#page=12) rows refer to an estate (Rochwargier / Rochwarger). The [1936](https://monitorpolski.gov.pl/M1936230000000.pdf#page=9) and [1937](https://dziennikustaw.gov.pl/M1937233000000.pdf#page=6) rows name Gencia Rochwarger and also list loan **31975**.
+
+The bank still used 93/95 after the family appeared at 81 in 1935. A mortgage description can preserve older numbering. These are repeated notices, not proof of sale, tenancy, a move or kinship. A plan or valuation tying mortgage 8512 to a later street number would let us test whether 93 became 81.
+
 ## Research update: 29–31 December 2026
 
 This dated update supersedes the preliminary interpretations and open-status statements in the April 2026 log below. Earlier entries are preserved as research history. Confidence levels distinguish source evidence from a family relationship or an inferred identity.
