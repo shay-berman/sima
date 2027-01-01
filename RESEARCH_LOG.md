@@ -113,6 +113,12 @@ The 1928 voter index gives Jeruchim Mejer Boksenbaum’s address as Łucka 93 in
 
 The bank still used 93/95 after the family appeared at 81 in 1935. A mortgage description can preserve older numbering. These are repeated notices, not proof of sale, tenancy, a move or kinship. A plan or valuation tying mortgage 8512 to a later street number would let us test whether 93 became 81.
 
+### Search 94 / agent94 — A nearby workshop kept number 97
+
+[Ziemia Kowelska, 1938, p. 6](https://mbc.cyfrowemazowsze.pl/Content/35244/PDF/35244.pdf#page=6) lists Feliks Słowik under locksmiths and mechanics at Łucka 97, Marcin Herlen at 97 and Konstanty Zgliczyński at 95. A [1939 workshop advertisement, p. 4](https://bc.wbp.lublin.pl/Content/25241/26289_CZAS-2394c_Alarm-Kowelski--Jednodniowka_0000.pdf#page=4) gives Słowik’s full name and trade at al. Piłsudskiego **97**.
+
+This is a comparison of business addresses, not a cadastral map. It independently places 95 in commercial use in 1938 and shows why we cannot apply a uniform numerical offset to the whole street. It does not establish whether 93 became 81. The decisive test remains a plan or later description of mortgage 8512.
+
 ## Research update: 29–31 December 2026
 
 This dated update supersedes the preliminary interpretations and open-status statements in the April 2026 log below. Earlier entries are preserved as research history. Confidence levels distinguish source evidence from a family relationship or an inferred identity.
