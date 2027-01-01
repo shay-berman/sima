@@ -2175,3 +2175,20 @@ Best next research move:
 Current practical status:
 - local search: exhausted for now without a new sister-name hit
 - Yad Vashem search: still open, but blocked by missing proven sister names
+
+
+## Research addendum: 1 January 2027, evening
+
+### Search 101 / agent101, Search 102 / agent102, Search 103 / agent103 — Kowel property cross-reference
+
+The [May 1929 provincial notice, p. 104](https://jbc.bj.uj.edu.pl/Content/85639/PDF/NDIGCZAS003514_1929_007.pdf#page=4) lists Rochwarger, Gencja under Kowel for loan 232. The [November 1928 notice, p. 5](https://jbc.bj.uj.edu.pl/Content/87163/PDF/NDIGCZAS003514_1928_012.pdf#page=5) prints Równe for the same loan and street number (Rochwargier, Giencia). Keep this discrepancy open.
+
+The [June 1929 table](https://monitorpolski.gov.pl/M1929126000000.pdf#page=6) gives Łucka 95, loan 232, a separate register reference 5-296 (not the mortgage column) and 2,403.50 square metres. The [October 1931 table](https://www.dziennikustaw.gov.pl/M1931236000000.pdf#page=7) gives the same area and owner name for 95 and 93 together, mortgage 8512. Compare both registers against a parcel plan. This does not establish tenancy, a sale or renumbering to 81.
+
+### Search 106 / agent106 — Where to check the Australian migration lead
+
+The [USHMM guide, pp. 141–142](https://www.ushmm.org/m/pdfs/20121007-English_sources.pdf#page=141) identifies Jewish Care in Victoria as the source of RG-69.004M. The [JDC inventory](https://archives.jdc.org/our-collections/names-index/lists-in-the-names-index/) distinguishes passenger lists from landing-permit and tracing files in Melbourne. The index entry in Search 41 alone does not establish arrival or kinship.
+
+### Search 111 / agent111, Search 112 / agent112, Search 113 / agent113, Search 114 / agent114 — Los Angeles directory cross-check
+
+The [Los Angeles Public Library street directories](https://rescarta.lapl.org/ResCarta-Web/jsp/RcWebBrowseCollections.jsp) list Mildred Richards on Malabar at the same house with a consistent telephone listing in May 1956 (p. 474), March 1960 (p. 498) and July 1973 (p. 224, Los Angeles section). The 1956 Wabash page (p. 786) does not list the proposed number in the relevant sequence. These are three snapshots of one directory series, not a continuous residence record. The house number differs from the tentative 1950 reading. Neither the census identity nor the link to the 1980 burial is proven.
