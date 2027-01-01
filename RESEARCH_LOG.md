@@ -2192,3 +2192,17 @@ The [USHMM guide, pp. 141–142](https://www.ushmm.org/m/pdfs/20121007-English_s
 ### Search 111 / agent111, Search 112 / agent112, Search 113 / agent113, Search 114 / agent114 — Los Angeles directory cross-check
 
 The [Los Angeles Public Library street directories](https://rescarta.lapl.org/ResCarta-Web/jsp/RcWebBrowseCollections.jsp) list Mildred Richards on Malabar at the same house with a consistent telephone listing in May 1956 (p. 474), March 1960 (p. 498) and July 1973 (p. 224, Los Angeles section). The 1956 Wabash page (p. 786) does not list the proposed number in the relevant sequence. These are three snapshots of one directory series, not a continuous residence record. The house number differs from the tentative 1950 reading. Neither the census identity nor the link to the 1980 burial is proven.
+
+### Search 115 / agent115 and Search 116 / agent116 — Resolving the census street
+
+In [NARA 1950, Los Angeles ED 66-1599](https://1950census.archives.gov/search/?county=Los%20Angeles&ed=66-1599&state=CA), image 13 (sheet 12), line 6 explicitly redirects dwelling 135 to sheet 74, line 20. Image 17 confirms the name Mildred Richards and the same serial. The regular sheet establishes **Malabar**, not Wabash. Both streets bound this district, so the district description alone could not settle the reading.
+
+The later directory number falls in [ED 66-1600](https://1950census.archives.gov/search/?county=Los%20Angeles&ed=66-1600&state=CA). Image 19, sheet 18, lines 15–16 list another household in a rear unit. That does not account for every unit. The census and directory addresses differ; a move is possible, not established. No new proof of identity with the 1980 decedent or of kinship.
+
+### Search 117 / agent117 and Search 118 / agent118 — The Radom furniture factory
+
+The factory name in the 1988 testimony is consistent with **Giętówka**, a local nickname. A [January 1933 report, p. 3](https://jbc.bj.uj.edu.pl/Content/635751/0021_NDIGCZAS034550_99168161.pdf#page=3) uses the nickname and discusses factory workers. A [1933 business listing](https://jbc.bj.uj.edu.pl/Content/970841/NDIGCZAS102509_1933.pdf#page=104) identifies Johann Kohn i S-ka and the owners Leszcz and Tajchman. The [Radom memorial book](https://www.jewishgen.org/yizkor/radom/rade003.html) uses the variant J. Cohen with the same owners. [Local history](https://www.cozadzien.pl/artykul/60306,historia-fabryki-mebli-gietych-johann-kohn-i-s-ka) places the factory in production in 1934. Strong candidate, not an employment record.
+
+### Search 119 / agent119 and Search 120 / agent120 — A better source for parentage
+
+The surviving [sequestered Kohn factory collection](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/28667) contains financial material from 1913–1918, not the relevant payroll. Instead, [JRI-Poland](https://jri-poland.org/blog/radom-id-cards-1929-1934/) describes 1934 municipal identity applications with birthplaces, parentage and often photographs. [Radom 58/1/0/3.3/8831](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10551604) covers applications 1–100 only. These are not passports. No application has yet been identified for Sima.
